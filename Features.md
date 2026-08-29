@@ -75,3 +75,40 @@ MODの機能を紹介します.
 <img width="735" height="274" alt="menu_report_ysyqol" src="https://github.com/user-attachments/assets/13d0d9d7-c60d-4e80-8581-249febee880a" />
 
 
+---
+
+# クイックセーブとクイックロード
+
+### クイックセーブとクイックロードの機能追加
+
+ゲーム内の一部UIにクイックセーブとクイックロードボタンを追加します.
+
+<img width="707" height="127" alt="hotel_main_qsl_ysyqol" src="https://github.com/user-attachments/assets/866b33dc-f6c2-4167-b131-76214a3d49e7" />
+
+### クイックロード確認を省略
+
+クイックロード実行時に確認メッセージが表示されないようにします.
+
+<img width="753" height="382" alt="ql_confirm_ysyqol" src="https://github.com/user-attachments/assets/084e84ba-b678-43f9-96eb-dd39fb502320" />
+
+---
+
+# おまけ機能
+
+### 非公式日本語翻訳を使用
+
+言語設定で日本語が選択されている場合, 非公式翻訳でゲーム内テキストを置換します. また, EDムービーに日本語字幕を追加します.
+
+システムおよびストーリーに登場する固有名詞が公式日本語訳と異なりますのでご注意ください.
+
+> [非公式日本語化MOD](https://github.com/fronsglaciei/ysytrans)の機能を統合したものです.
+
+---
+
+# その他
+
+### バグフィックス
+
+一部のバグを修正する機能です. MODが適用される場合, 必ず実行されます.
+
+* ノベルモード中, エヴナの立ち絵が一部表示されない問題を修正
