@@ -80,3 +80,11 @@ MOD本体は最新版の`FG.Mods.YSYard.QoL.zip`をダウンロードしてく�
 # MODの動作確認
 
 MODが正常にインストールされると, ゲーム内設定画面にMODの設定ボタンが追加表示されるようになります.
+
+<img width="154" height="186" alt="settings_button_ysyqol" src="https://github.com/user-attachments/assets/57613bc5-43ce-4767-8968-3bcecdda2214" />
+
+### BepInExについて
+
+初回起動時, *BepInEx IL2CPP*は初期化処理で`BepInEx`ディレクトリ以下に各種ファイルを生成します. しばらく時間がかかるので, スタート画面が表示されるまでお待ちください.
+
+また, ゲームのアップデートが配信された後に起動すると, 同様の初期化処理が実行される場合があります.
